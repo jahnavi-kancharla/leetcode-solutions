@@ -45,11 +45,8 @@ class Uf_Dsu {
     }
 
     f(a) {
-        let { p } = this
-        if (p[a] === a) return a
-
-        let r = this.f(p[a])
-        return p[a] = this.f(p[a])
+        if (this.p[a] === a) return a;
+        return this.p[a] = this.f(this.p[a]);
     }
 
     u(a, b) {
