@@ -24,6 +24,7 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Hash Table
@@ -50,6 +51,7 @@
 |  |
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Enumeration
 |  |
 | ------- |
@@ -66,16 +68,20 @@
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Matrix
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
