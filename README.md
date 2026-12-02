@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Hash Table
@@ -61,4 +62,20 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+## Depth-First Search
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+## Union-Find
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+## Matrix
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
