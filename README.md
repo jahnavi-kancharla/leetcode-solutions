@@ -89,4 +89,28 @@
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
+## Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Design
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Binary Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
