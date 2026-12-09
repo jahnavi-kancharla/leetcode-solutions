@@ -28,6 +28,7 @@
 | [1020-number-of-enclaves](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Hash Table
@@ -112,6 +113,7 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Binary Tree
 |  |
 | ------- |
@@ -120,4 +122,8 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Simulation
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
