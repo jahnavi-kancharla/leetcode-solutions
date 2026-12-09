@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1154-day-of-the-year](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1154-day-of-the-year) |
 ## String
 |  |
@@ -26,6 +27,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1020-number-of-enclaves](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
@@ -44,6 +46,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Bit Manipulation
@@ -118,6 +121,7 @@
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Binary Tree
 |  |
@@ -135,4 +139,20 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
