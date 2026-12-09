@@ -8,6 +8,7 @@
 ## String
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1021-remove-outermost-parentheses](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1154-day-of-the-year](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1154-day-of-the-year) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
@@ -35,12 +36,14 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0414-third-maximum-number) |
+| [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Bit Manipulation
@@ -55,6 +58,7 @@
 ## Counting
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Enumeration
@@ -112,6 +116,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Binary Tree
@@ -126,4 +131,8 @@
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
