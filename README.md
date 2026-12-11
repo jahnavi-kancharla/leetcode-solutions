@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0414-third-maximum-number](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -122,6 +123,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
