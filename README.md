@@ -33,6 +33,7 @@
 | [1020-number-of-enclaves](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
@@ -52,6 +53,7 @@
 | [0414-third-maximum-number](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0973-k-closest-points-to-origin](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
@@ -63,6 +65,7 @@
 |  |
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2182-construct-string-with-repeat-limit](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2182-construct-string-with-repeat-limit) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Counting
@@ -173,4 +176,8 @@
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0547-number-of-provinces) |
+## Counting Sort
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
