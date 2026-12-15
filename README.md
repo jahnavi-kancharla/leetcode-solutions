@@ -14,6 +14,7 @@
 | [1154-day-of-the-year](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1154-day-of-the-year) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2182-construct-string-with-repeat-limit](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2182-construct-string-with-repeat-limit) |
+| [3884-first-matching-character-from-both-ends](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
