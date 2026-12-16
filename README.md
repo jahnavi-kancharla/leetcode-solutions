@@ -13,6 +13,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1154-day-of-the-year](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1154-day-of-the-year) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2182-construct-string-with-repeat-limit](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2182-construct-string-with-repeat-limit) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -34,6 +35,7 @@
 | [1020-number-of-enclaves](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1389-create-target-array-in-the-given-order](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1389-create-target-array-in-the-given-order) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
