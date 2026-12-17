@@ -39,6 +39,7 @@
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2553-separate-the-digits-in-an-array](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
@@ -157,6 +158,7 @@
 |  |
 | ------- |
 | [1389-create-target-array-in-the-given-order](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1389-create-target-array-in-the-given-order) |
+| [2553-separate-the-digits-in-an-array](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Bucket Sort
 |  |
