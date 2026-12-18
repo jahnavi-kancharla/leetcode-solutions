@@ -39,6 +39,7 @@
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2367-number-of-arithmetic-triplets](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2553-separate-the-digits-in-an-array](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
@@ -50,6 +51,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2182-construct-string-with-repeat-limit](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2182-construct-string-with-repeat-limit) |
+| [2367-number-of-arithmetic-triplets](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [3731-find-missing-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -83,11 +85,13 @@
 ## Enumeration
 |  |
 | ------- |
+| [2367-number-of-arithmetic-triplets](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Two Pointers
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [2367-number-of-arithmetic-triplets](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
