@@ -9,6 +9,7 @@
 ## String
 |  |
 | ------- |
+| [0079-word-search](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0079-word-search) |
 | [0451-sort-characters-by-frequency](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1021-remove-outermost-parentheses](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1154-day-of-the-year](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1154-day-of-the-year) |
@@ -28,6 +29,7 @@
 ## Array
 |  |
 | ------- |
+| [0079-word-search](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0079-word-search) |
 | [0349-intersection-of-two-arrays](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0414-third-maximum-number](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0414-third-maximum-number) |
@@ -101,6 +103,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0079-word-search) |
 | [0547-number-of-provinces](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1020-number-of-enclaves) |
@@ -125,6 +128,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0079-word-search) |
 | [0695-max-area-of-island](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
@@ -193,4 +197,8 @@
 |  |
 | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
