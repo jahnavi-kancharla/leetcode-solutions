@@ -38,6 +38,7 @@
 | [1020-number-of-enclaves](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1389-create-target-array-in-the-given-order](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1389-create-target-array-in-the-given-order) |
+| [1534-count-good-triplets](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1534-count-good-triplets) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1905-count-sub-islands](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -88,6 +89,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [1534-count-good-triplets](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/1534-count-good-triplets) |
 | [2367-number-of-arithmetic-triplets](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [3745-maximize-expression-of-three-elements](https://github.com/jahnavi-kancharla/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Two Pointers
